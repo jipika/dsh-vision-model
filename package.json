@@ -1,7 +1,6 @@
 {
   "name": "dsh-vision-model",
   "version": "0.1.0",
-  "private": true,
   "description": "在「设置 → 通用」加一行「视觉子代理模型」下拉，选择 subagent_vision 使用的 provider/model，改完即时生效（走 Cordis fiber.update 热重载，noSave 不写回 YAML）。",
   "type": "module",
   "main": "./lib/index.js",
@@ -14,7 +13,8 @@
     "lib/index.js",
     "lib/client.js",
     "README.md",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE"
   ],
   "license": "MIT",
   "dsh": {
@@ -25,5 +25,10 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-vision-model.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-vision-model#readme"
 }
